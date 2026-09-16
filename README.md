@@ -1,16 +1,19 @@
-## Hi there 👋
+# Bonjour, je suis Rachid
 
-<!--
-**jrachid/jrachid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Senior Python Developer & Technical Trainer**
 
-Here are some ideas to get you started:
+Développeur spécialisé dans la conception d’applications robustes,
+testables et maintenables.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack technique
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,fastapi,kotlin,spring,ts,react,postgres,docker,git,github,gitlab" />
+</p>
+
+- **Backend :** Python, FastAPI, Kotlin, Spring Boot
+- **Frontend :** TypeScript, React, HTMX
+- **Architecture :** DDD, architecture hexagonale, TDD
+- **Infrastructure :** Docker, CI/CD, PostgreSQL
+- **Activité :** Développement logiciel et formation technique
+- **Localisation :** France
