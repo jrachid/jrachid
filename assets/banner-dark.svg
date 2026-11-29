@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-label="Rachid Jeffali, Backend Architect">
+  <rect width="1200" height="320" rx="16" fill="#0D1117"/>
+  <rect x="0" y="0" width="10" height="320" rx="5" fill="#FFD43B"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+    <text x="64" y="112" font-size="64" font-weight="800" letter-spacing="2" fill="#F0F6FC">RACHID JEFFALI</text>
+    <text x="66" y="160" font-size="28" font-weight="600" fill="#79C0FF">Backend Architect · Architecture logicielle · SaaS</text>
+    <text x="66" y="200" font-size="20" fill="#8B949E">8 ans à concevoir des backends robustes, testables et mesurés, en Python, TypeScript et Kotlin</text>
+    <g font-size="17" font-weight="600" fill="#F0F6FC">
+      <rect x="64" y="234" width="76" height="40" rx="20" fill="#161B22" stroke="#30363D"/><text x="102" y="260" text-anchor="middle">DDD</text>
+      <rect x="152" y="234" width="232" height="40" rx="20" fill="#161B22" stroke="#30363D"/><text x="268" y="260" text-anchor="middle">Architecture hexagonale</text>
+      <rect x="396" y="234" width="252" height="40" rx="20" fill="#161B22" stroke="#30363D"/><text x="522" y="260" text-anchor="middle">Performance &amp; concurrence</text>
+      <rect x="660" y="234" width="180" height="40" rx="20" fill="#161B22" stroke="#30363D"/><text x="750" y="260" text-anchor="middle">Open source PyPI</text>
+      <rect x="852" y="234" width="160" height="40" rx="20" fill="#161B22" stroke="#30363D"/><text x="932" y="260" text-anchor="middle">IA Engineering</text>
+    </g>
+    <text x="1136" y="70" font-size="18" text-anchor="end" fill="#8B949E">France · Remote</text>
+  </g>
+</svg>
