@@ -37,7 +37,7 @@ Tous les badges sont vérifiables sur [Credly](https://www.credly.com/users/rach
 | Projet | Ce que j'ai fait | Impact |
 | --- | --- | --- |
 | **XPONE**, SaaS B2B | Refonte du modèle de concurrence de l'enrichissement : transaction coupée en trois, Java Virtual Threads | Connexion PostgreSQL tenue 3–5 s → ~10 ms · de 5 à **1 000+ opérations simultanées** |
-| **XPONE**, SaaS B2B | Monolithe modulaire en DDD, frontières vérifiées par ArchUnit, ~6 000 tests backend et 1 000+ tests front | **182 déploiements en 90 jours** (~14 par semaine) · 58 min du commit à la production |
+| **XPONE**, SaaS B2B | Monolithe modulaire en DDD, frontières vérifiées par ArchUnit, ~6 000 tests backend et 1 000+ tests front | **182 déploiements en 90 jours** (~14 par semaine) · 30 min du commit à la production |
 | **XPONE**, SaaS B2B | Résolution d'un OOM en production : `statement_timeout`, pagination, test qui interdit les listes non bornées | Requête de 5,7 min supprimée, retour bloqué par un test |
 | [**donnees-france.fr**](https://donnees-france.fr) | Pipelines Python, API FastAPI sur PostgreSQL/PostGIS, application Next.js, cache Node.js écrit sur mesure | **35 000+ fiches communes** · migration de domaine sans perte de référencement |
 | **ASSUR POWER**, freelance | 5 plateformes d'acquisition de leads : Next.js 16, Cloud Functions v2, Firestore fermé au navigateur | Zéro perte de lead : la demande est persistée avant la notification |
@@ -52,13 +52,13 @@ Tous les badges sont vérifiables sur [Credly](https://www.credly.com/users/rach
 | [tabcustody](https://github.com/jrachid/tabcustody) | Prouve, sans exécuter le fichier, qu'un modèle tabulaire en contexte (TabPFN, TabICL, TabDPT) contient ses données d'entraînement | [![PyPI](https://img.shields.io/pypi/v/tabcustody?color=3775A9&label=PyPI)](https://pypi.org/project/tabcustody/) |
 | [plancliff](https://github.com/jrachid/plancliff) | Trouve les requêtes PostgreSQL qui deviennent des centaines de fois plus lentes quand Postgres passe au plan générique, et fait échouer la CI avant la production | [![PyPI](https://img.shields.io/pypi/v/plancliff?color=3775A9&label=PyPI)](https://pypi.org/project/plancliff/) |
 | [cgu-checklist](https://github.com/jrachid/cgu-checklist) | Extension navigateur et CLI qui tirent des conditions générales une check-list, chaque point justifié par la clause exacte | |
-| [grap](https://github.com/jrachid/grap) | Gestionnaire de téléchargements en Go sans dépendance : morceaux en parallèle, reprise exacte après coupure, flux HLS | |
-| [claude-skills](https://github.com/jrachid/claude-skills) | Plugin Claude Code : documentation de base de code dont chaque affirmation est vérifiée dans le code | |
+| [grab](https://github.com/jrachid/grab) | Gestionnaire de téléchargements en Go sans dépendance : morceaux en parallèle, reprise exacte après coupure, flux HLS | |
+
 
 ## 🛠️ Stack technique
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,kotlin,spring,ts,nodejs,nextjs,react,go,postgres,kafka,docker,gitlab,githubactions,aws,gcp,firebase,cloudflare,linux" alt="Python, FastAPI, Django, Kotlin, Spring, TypeScript, Node.js, Next.js, React, Go, PostgreSQL, Kafka, Docker, GitLab, GitHub Actions, AWS, Google Cloud, Firebase, Cloudflare, Linux" />
+  <img src="https://skillicons.dev/icons?i=python,fastapi,django,kotlin,spring,ts,nodejs,nextjs,react,postgres,kafka,docker,gitlab,githubactions,aws,gcp,firebase,cloudflare,linux" alt="Python, FastAPI, Django, Kotlin, Spring, TypeScript, Node.js, Next.js, React, PostgreSQL, Kafka, Docker, GitLab, GitHub Actions, AWS, Google Cloud, Firebase, Cloudflare, Linux" />
 </p>
 
 - **Architecture :** DDD, architecture hexagonale, Clean Architecture, monolithe modulaire, conception d'API
